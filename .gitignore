@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build-Ausgabe (wird von build/build_rbxlx.py erzeugt)
+dist/
+
+# Geheimnisse und lokale Dateien (niemals committen)
+.env
+.env.*
+roblox.md
+secrets/
+*.key
+roblox_key
